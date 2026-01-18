@@ -1,0 +1,19 @@
+{
+  "name": "desafiocoffeapp",
+  "version": "1.0.0",
+  "description": "Desafio Cypress CoffeCartApp",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Rafael Rocha Arruda",
+  "license": "ISC",
+  "cypress-cucumber-preprocessor":{
+    "nonGlobalStepDefinitions": false,
+    "stepDefinitions": "cypress/support/step-definitions/"
+  },
+  "devDependencies": {
+    "cypress": "^15.9.0",
+    "cypress-cucumber-preprocessor": "^4.3.1"
+  }
+}
